@@ -1,0 +1,99 @@
+<style>
+      body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(#6b5bff, #0b03f3);
+        margin: 0;
+        padding: 30px;
+        color: #333;
+      }
+
+      .table-container {
+        background: rgb(42, 2, 243);
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 40px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th {
+        background: #2c7cd1;
+        color: white;
+        text-align: left;
+        padding: 12px;
+      }
+
+      td {
+        padding: 12px;
+        background: #ffffff;
+        border-bottom: 1px solid #e2e2e2;
+      }
+
+      tr:nth-child(even) td {
+        background: #f4f4f4;
+      }
+
+      .section-title {
+        color: white;
+        font-weight: bold;
+        margin: 10px 0 10px;
+        letter-spacing: 2px;
+        font-size: 14px;
+      }
+
+      .order-btn {
+        text-decoration: none;
+        color: #2c7cd1;
+        font-weight: bold;
+      }
+      
+      .table-container {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        border-radius: 16px;
+        padding: 25px;
+        margin-bottom: 45px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        transition: 0.3s;
+      }
+
+      .table-container:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.22);
+      }
+
+      th {
+        background: linear-gradient(90deg, #2674d8, #3aa6f8);
+        padding: 14px;
+        font-size: 15px;
+      }
+
+      td {
+        padding: 14px;
+        font-size: 15px;
+      }
+
+      tr:hover td {
+        background: #eaf4ff !important;
+        transition: 0.2s;
+      }
+
+      .order-btn {
+        padding: 6px 10px;
+        border-radius: 8px;
+        background: #edf6ff;
+        border: 1px solid #bcdcff;
+        transition: 0.2s;
+        display: inline-block;
+      }
+
+      .order-btn:hover {
+        background: #d5e9ff;
+        transform: scale(1.06);
+      }
+    </style>
+  </head>
